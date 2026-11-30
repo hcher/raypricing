@@ -1,0 +1,12 @@
+{
+  "config": {
+    "objective": "regression",
+    "learning_rate": 0.1250330145320411,
+    "num_leaves": 74,
+    "min_data_in_leaf": 62,
+    "feature_fraction": 0.9205597617797845,
+    "bagging_fraction": 0.9816177536617805,
+    "lambda_l2": 0.15935114935825784
+  },
+  "rounds": 999
+}

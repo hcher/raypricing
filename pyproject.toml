@@ -1,0 +1,23 @@
+[project]
+name = "raypricing"
+version = "0.1.0"
+description = "Parallel surge-pricing backtest platform on Ray, using NYC TLC HVFHV trips"
+requires-python = ">=3.11"
+# Exact versions this project was tested with (Apple Silicon, macOS, Python 3.11).
+# macOS also needs the OpenMP runtime for LightGBM: conda install -c conda-forge llvm-openmp
+dependencies = [
+    "ray[data,tune,default]==2.60.1",
+    "lightgbm==4.7.0",
+    "pyarrow==26.0.1",
+    "pandas==3.1.1",
+    "numpy==2.4.6",
+    "matplotlib==3.11.2",
+    "requests==2.34.2",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

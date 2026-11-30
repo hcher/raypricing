@@ -1,0 +1,10 @@
+{
+  "k_supply": 1.756290180254005,
+  "wait_exp": 0.11402807298766321,
+  "demand_elasticity": 0.5,
+  "supply_elasticity": 0.3,
+  "fixed_multiplier": 1.0,
+  "m_min": 1.0,
+  "m_max": 2.5,
+  "completion_target_feb": 0.95
+}
